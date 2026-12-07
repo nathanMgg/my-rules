@@ -1,0 +1,30 @@
+# Muse / Meta AI — Classical rules
+# OpenClash / Clash Meta (Mihomo): behavior=classical, format=text
+
+# Muse and Meta AI
+DOMAIN-SUFFIX,muse.ai
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,metaaivm.com
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+
+# Meta sign-in and shared assets
+DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
+DOMAIN-SUFFIX,fb.com
+DOMAIN-SUFFIX,fbcdn.net
+
+# Muse and Hatch gateway compatibility
+DOMAIN,node.hatch.one
+DOMAIN-SUFFIX,customer.prod.willow606.com
+
+# Muse OHTTP privacy relays
+DOMAIN,ohttp-gateway.atmeta.com
+DOMAIN,meta-ohttp-relay-prod.fastly-edge.com
+DOMAIN,meta-ohttp-relay-dev.fastly-edge.com
+DOMAIN,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN,meta.privacy-gateway.cloudflare.com
+DOMAIN,meta.hpke-keys.privacy-gateway.cloudflare.com

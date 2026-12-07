@@ -1,0 +1,30 @@
+# Muse / Meta AI — Quantumult X
+# Policy: 美国
+
+# Muse and Meta AI
+HOST-SUFFIX,muse.ai,美国
+HOST-SUFFIX,meta.ai,美国
+HOST-SUFFIX,museai.com,美国
+HOST-SUFFIX,ecto1.ai,美国
+HOST-SUFFIX,metaaivm.com,美国
+HOST-SUFFIX,metaaiusercontent.com,美国
+HOST-SUFFIX,ecto1usercontent.com,美国
+
+# Meta sign-in and shared assets
+HOST-SUFFIX,meta.com,美国
+HOST-SUFFIX,facebook.com,美国
+HOST-SUFFIX,facebook.net,美国
+HOST-SUFFIX,fb.com,美国
+HOST-SUFFIX,fbcdn.net,美国
+
+# Muse and Hatch gateway compatibility
+HOST,node.hatch.one,美国
+HOST-SUFFIX,customer.prod.willow606.com,美国
+
+# Muse OHTTP privacy relays
+HOST,ohttp-gateway.atmeta.com,美国
+HOST,meta-ohttp-relay-prod.fastly-edge.com,美国
+HOST,meta-ohttp-relay-dev.fastly-edge.com,美国
+HOST,meta-ohttp-config-prod.fastly-edge.com,美国
+HOST,meta.privacy-gateway.cloudflare.com,美国
+HOST,meta.hpke-keys.privacy-gateway.cloudflare.com,美国
