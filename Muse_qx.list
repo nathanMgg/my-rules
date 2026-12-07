@@ -1,30 +1,30 @@
 # Muse / Meta AI — Quantumult X
-# Policy: 美国
+# Set the outbound policy on this resource with force-policy.
 
 # Muse and Meta AI
-HOST-SUFFIX,muse.ai,美国
-HOST-SUFFIX,meta.ai,美国
-HOST-SUFFIX,museai.com,美国
-HOST-SUFFIX,ecto1.ai,美国
-HOST-SUFFIX,metaaivm.com,美国
-HOST-SUFFIX,metaaiusercontent.com,美国
-HOST-SUFFIX,ecto1usercontent.com,美国
+HOST-SUFFIX,muse.ai,proxy
+HOST-SUFFIX,meta.ai,proxy
+HOST-SUFFIX,museai.com,proxy
+HOST-SUFFIX,ecto1.ai,proxy
+HOST-SUFFIX,metaaivm.com,proxy
+HOST-SUFFIX,metaaiusercontent.com,proxy
+HOST-SUFFIX,ecto1usercontent.com,proxy
 
 # Meta sign-in and shared assets
-HOST-SUFFIX,meta.com,美国
-HOST-SUFFIX,facebook.com,美国
-HOST-SUFFIX,facebook.net,美国
-HOST-SUFFIX,fb.com,美国
-HOST-SUFFIX,fbcdn.net,美国
+HOST-SUFFIX,meta.com,proxy
+HOST-SUFFIX,facebook.com,proxy
+HOST-SUFFIX,facebook.net,proxy
+HOST-SUFFIX,fb.com,proxy
+HOST-SUFFIX,fbcdn.net,proxy
 
 # Muse and Hatch gateway compatibility
-HOST,node.hatch.one,美国
-HOST-SUFFIX,customer.prod.willow606.com,美国
+HOST,node.hatch.one,proxy
+HOST-SUFFIX,customer.prod.willow606.com,proxy
 
 # Muse OHTTP privacy relays
-HOST,ohttp-gateway.atmeta.com,美国
-HOST,meta-ohttp-relay-prod.fastly-edge.com,美国
-HOST,meta-ohttp-relay-dev.fastly-edge.com,美国
-HOST,meta-ohttp-config-prod.fastly-edge.com,美国
-HOST,meta.privacy-gateway.cloudflare.com,美国
-HOST,meta.hpke-keys.privacy-gateway.cloudflare.com,美国
+HOST,ohttp-gateway.atmeta.com,proxy
+HOST,meta-ohttp-relay-prod.fastly-edge.com,proxy
+HOST,meta-ohttp-relay-dev.fastly-edge.com,proxy
+HOST,meta-ohttp-config-prod.fastly-edge.com,proxy
+HOST,meta.privacy-gateway.cloudflare.com,proxy
+HOST,meta.hpke-keys.privacy-gateway.cloudflare.com,proxy
